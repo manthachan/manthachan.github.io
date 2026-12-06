@@ -1,7 +1,6 @@
 :root {
   --navy: #0b1f3a;
-  --blue: #1d4ed8;
-  --sky: #0ea5e9;
+  --robin: #1fcecb;
   --ink: #0f172a;
   --muted: #475569;
   --line: #e2e8f0;
@@ -34,21 +33,10 @@ ol {
 
 /* Hero */
 .hero {
-  background: linear-gradient(120deg, var(--navy) 0%, var(--blue) 55%, var(--sky) 100%);
-  color: #fff;
-  padding: 88px 24px 96px;
+  background: var(--robin);
+  color: var(--ink);
+  padding: 88px 24px 72px;
   text-align: center;
-  position: relative;
-  overflow: hidden;
-}
-
-.hero::after {
-  content: "";
-  position: absolute;
-  inset: auto -10% -60px -10%;
-  height: 120px;
-  background: var(--bg);
-  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
 }
 
 .hero h1 {
@@ -72,8 +60,9 @@ ol {
 }
 
 .badge {
-  background: rgba(255, 255, 255, 0.16);
-  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  color: var(--ink);
   padding: 6px 14px;
   border-radius: 999px;
   font-size: 0.9rem;
@@ -103,7 +92,7 @@ h2::before {
   width: 6px;
   height: 24px;
   border-radius: 3px;
-  background: linear-gradient(var(--blue), var(--sky));
+  background: var(--robin);
 }
 
 .section-head {
@@ -179,17 +168,17 @@ h2::before {
 }
 
 .filter:hover {
-  border-color: var(--sky);
+  border-color: var(--robin);
 }
 
 .filter:focus-visible {
-  outline: 2px solid var(--sky);
+  outline: 2px solid var(--robin);
   outline-offset: 2px;
 }
 
 .filter.active {
-  color: #fff;
-  background: linear-gradient(120deg, var(--blue), var(--sky));
+  color: var(--ink);
+  background: var(--robin);
   border-color: transparent;
 }
 
@@ -207,7 +196,7 @@ h2::before {
 
 .achievement:hover {
   transform: translateY(-3px);
-  box-shadow: 0 14px 34px rgba(29, 78, 216, 0.14);
+  box-shadow: 0 14px 34px rgba(31, 206, 203, 0.45);
 }
 
 .achievement::before {
@@ -217,15 +206,15 @@ h2::before {
   top: 0;
   bottom: 0;
   width: 4px;
-  background: linear-gradient(var(--blue), var(--sky));
+  background: var(--robin);
 }
 
 .achievement .period {
   display: inline-block;
   font-size: 0.8rem;
   font-weight: 600;
-  color: var(--blue);
-  background: #eff6ff;
+  color: var(--ink);
+  background: var(--robin);
   padding: 3px 10px;
   border-radius: 999px;
   margin-bottom: 12px;
@@ -241,6 +230,8 @@ h2::before {
 
 /* Experience */
 .timeline {
+  --rail: 8px;
+  --dot: 14px;
   position: relative;
   padding-left: 28px;
 }
@@ -248,11 +239,13 @@ h2::before {
 .timeline::before {
   content: "";
   position: absolute;
-  left: 7px;
-  top: 6px;
+  left: var(--rail);
+  top: calc(1.1rem * 0.8);
   bottom: 6px;
   width: 2px;
+  box-sizing: border-box;
   background: var(--line);
+  transform: translateX(-50%);
 }
 
 .job {
@@ -267,13 +260,15 @@ h2::before {
 .job::before {
   content: "";
   position: absolute;
-  left: -26px;
-  top: 6px;
-  width: 14px;
-  height: 14px;
+  left: calc(var(--rail) - 28px);
+  top: calc(1.1rem * 0.8);
+  width: var(--dot);
+  height: var(--dot);
+  box-sizing: border-box;
   border-radius: 50%;
   background: var(--card);
-  border: 3px solid var(--blue);
+  border: 3px solid var(--robin);
+  transform: translate(-50%, -50%);
 }
 
 .job h3 {
@@ -316,7 +311,7 @@ h2::before {
 }
 
 .skill:hover {
-  border-color: var(--sky);
+  border-color: var(--robin);
 }
 
 /* Footer */
@@ -333,7 +328,7 @@ footer {
   }
 
   .hero {
-    padding: 64px 20px 80px;
+    padding: 64px 20px 56px;
   }
 }
 

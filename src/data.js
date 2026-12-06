@@ -2,8 +2,8 @@ export const profile = {
   name: "Samantha Chan",
   role: "Lead Engineer",
   location: "Hong Kong SAR",
-  tagline: "11+ years in engineering",
-  badges: ["Hong Kong SAR", "11+ years in engineering", "Web · Mobile · Leadership"],
+  tagline: "14+ years in engineering",
+  badges: ["Hong Kong SAR", "14+ years in engineering", "Web · Mobile · Leadership"],
   about: [
     "I lead engineers building web and mobile products that help people discover and connect with opportunities. My work sits where user needs, product direction and engineering delivery meet.",
     "I care about two things in equal measure: shipping well-built products, and growing the people who build them. I manage and coach engineers, partner closely with Product, Design and Analytics, and work to make how teams build, release and support software better over time.",

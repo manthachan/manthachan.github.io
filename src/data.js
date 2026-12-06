@@ -102,16 +102,53 @@ export const experience = [
   },
 ];
 
-export const skills = [
-  "Software Development",
-  "Software Systems Engineering",
-  "Technical Leadership",
-  "Engineering Management",
-  "Coaching & Mentoring",
-  "A/B Testing",
-  "Analytics",
-  "Web",
-  "Mobile",
-  "API Integration",
-  "Cross-functional Partnership",
+export const skillGroups = [
+  {
+    label: "Languages / Frameworks",
+    items: [
+      "TypeScript",
+      "JavaScript",
+      "React",
+      "Node.js",
+      "GraphQL",
+      "HTML5",
+      "CSS",
+      "C++",
+      "PHP",
+      "MySQL",
+      "jQuery",
+    ],
+  },
+  {
+    label: "Cloud & AI",
+    items: ["AWS", "Generative AI and LLM-powered product features"],
+  },
+  {
+    label: "Engineering Tools",
+    items: [
+      "GitHub",
+      "Jira",
+      "Confluence",
+      "Datadog",
+      "Splunk",
+      "New Relic",
+      "PagerDuty",
+      "Snyk",
+      "Buildkite",
+      "Renovate",
+    ],
+  },
+  {
+    label: "Ways of Working",
+    items: ["Agile delivery", "Stakeholder management", "OKR planning", "A/B testing"],
+  },
+  {
+    label: "Soft Skills",
+    items: [
+      "People leadership",
+      "Coaching",
+      "Cross-regional collaboration",
+      "Stakeholder communication",
+    ],
+  },
 ];

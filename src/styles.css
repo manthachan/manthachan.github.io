@@ -1,6 +1,7 @@
 :root {
   --navy: #0b1f3a;
   --robin: #1fcecb;
+  --robin-deep: #107874;
   --ink: #0f172a;
   --muted: #475569;
   --line: #e2e8f0;
@@ -43,12 +44,14 @@ ol {
   margin: 0;
   font-size: clamp(2.4rem, 6vw, 4rem);
   letter-spacing: -0.02em;
+  color: var(--card);
 }
 
 .hero .role {
   margin: 10px 0 0;
   font-size: 1.25rem;
   opacity: 0.92;
+  color: var(--card);
 }
 
 .badges {
@@ -60,9 +63,9 @@ ol {
 }
 
 .badge {
-  background: rgba(255, 255, 255, 0.55);
-  border: 1px solid rgba(15, 23, 42, 0.14);
-  color: var(--ink);
+  background: var(--robin-deep);
+  border: 1px solid transparent;
+  color: var(--card);
   padding: 6px 14px;
   border-radius: 999px;
   font-size: 0.9rem;
@@ -294,6 +297,19 @@ h2::before {
 }
 
 /* Skills */
+.skill-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.skill-group h3 {
+  margin: 0 0 10px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
 .skills {
   display: flex;
   flex-wrap: wrap;

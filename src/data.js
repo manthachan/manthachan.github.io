@@ -1,0 +1,95 @@
+export const profile = {
+  name: "Samantha Chan",
+  role: "Lead Engineer",
+  location: "Hong Kong SAR",
+  tagline: "11+ years in engineering",
+  badges: ["Hong Kong SAR", "11+ years in engineering", "Web · Mobile · Leadership"],
+  about: [
+    "I lead engineers building web and mobile products that help people discover and connect with opportunities. My work sits where user needs, product direction and engineering delivery meet.",
+    "I care about two things in equal measure: shipping well-built products, and growing the people who build them. I manage and coach engineers, partner closely with Product, Design and Analytics, and work to make how teams build, release and support software better over time.",
+  ],
+  focusAreas: [
+    "Web and mobile product engineering",
+    "Technical leadership and decision-making",
+    "Engineering management and coaching",
+    "Experimentation and analytics (A/B testing)",
+    "Cross-team API integration and staged rollouts",
+    "Analytics platform rollouts",
+  ],
+  footer: "Engineering leadership · Product engineering · Mentoring",
+};
+
+const CURRENT = "Sep 2022 - Present";
+const PREVIOUS = "Jan 2015 - Aug 2022";
+
+export const achievements = [
+  {
+    period: CURRENT,
+    era: "current",
+    title: "Leading engineering teams",
+    text: "Lead engineers building web and mobile experiences that help people discover and connect with opportunities.",
+  },
+  {
+    period: CURRENT,
+    era: "current",
+    title: "Growing engineers",
+    text: "Manage and coach engineers, with a focus on supporting each person's career development.",
+  },
+  {
+    period: CURRENT,
+    era: "current",
+    title: "Delivery and engineering practice",
+    text: "Guide technical decisions, address delivery risks early, and improve how teams build, release and support their products.",
+  },
+  {
+    period: CURRENT,
+    era: "current",
+    title: "Turning needs into priorities",
+    text: "Partner with Product, Design and Analytics to translate user needs into clear engineering priorities.",
+  },
+  {
+    period: PREVIOUS,
+    era: "previous",
+    title: "Hands-on technical leadership",
+    text: "Provided hands-on technical leadership for search and job discovery experiences.",
+  },
+  {
+    period: PREVIOUS,
+    era: "previous",
+    title: "Analytics platform rollout",
+    text: "Helped lead the rollout of a new analytics platform across multiple Asian markets.",
+  },
+  {
+    period: PREVIOUS,
+    era: "previous",
+    title: "Experimentation across markets",
+    text: "Owned multiple A/B tests across Australia, New Zealand and Asia, contributing to implementation and measurement.",
+  },
+  {
+    period: PREVIOUS,
+    era: "previous",
+    title: "Unified experience across platforms",
+    text: "Worked with web, mobile and platform teams to align API integrations and plan a staged rollout toward a unified experience.",
+  },
+];
+
+export const experience = [
+  { title: "Lead Engineer", period: CURRENT, location: "Hong Kong SAR" },
+  { title: "Principal Software Engineer", period: PREVIOUS },
+];
+
+export const experienceSummary = "Full-time · 11 years 11 months of professional experience";
+
+export const skills = [
+  "Software Development",
+  "Software Systems Engineering",
+  "Technical Leadership",
+  "Engineering Management",
+  "Coaching & Mentoring",
+  "A/B Testing",
+  "Analytics",
+  "Web",
+  "Mobile",
+  "API Integration",
+  "Cross-functional Partnership",
+];

@@ -286,9 +286,16 @@ h2::before {
   font-size: 0.95rem;
 }
 
-.card .summary {
-  margin: 18px 0 0;
-  font-size: 0.92rem;
+.job-bullets {
+  margin-top: 10px;
+  padding-left: 18px;
+  list-style: disc;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.job-bullets li + li {
+  margin-top: 4px;
 }
 
 /* Skills */

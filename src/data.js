@@ -74,11 +74,33 @@ export const achievements = [
 ];
 
 export const experience = [
-  { title: "Lead Engineer", period: CURRENT, location: "Hong Kong SAR" },
-  { title: "Principal Software Engineer", period: PREVIOUS },
+  { title: "Lead Engineer", period: CURRENT, location: "Hong Kong SAR", bullets: [] },
+  {
+    title: "Principal Software Engineer",
+    period: PREVIOUS,
+    bullets: [
+      "Provided hands-on technical leadership for search and job discovery experiences",
+    ],
+  },
+  {
+    title: "Analyst Programmer",
+    period: "Jul 2011 - Nov 2014",
+    bullets: [
+      "Built corporate websites, portals, mobile sites and Facebook apps for clients",
+      "Designed UI and page layouts, and maintained live websites",
+      "Prepared project documentation and user guides",
+    ],
+  },
+  {
+    title: "Project Specialist",
+    period: "Sep 2007 - Sep 2010",
+    bullets: [
+      "Delivered projects to agreed timeline, budget and quality standards",
+      "Partnered with business units across regions to implement solutions",
+      "Managed advertising client relationships and provided customer service",
+    ],
+  },
 ];
-
-export const experienceSummary = "Full-time · 11 years 11 months of professional experience";
 
 export const skills = [
   "Software Development",

@@ -1,4 +1,4 @@
-import { experience, experienceSummary } from "../data.js";
+import { experience } from "../data.js";
 
 export default function Experience() {
   return (
@@ -13,10 +13,16 @@ export default function Experience() {
                 {job.period}
                 {job.location ? ` · ${job.location}` : ""}
               </div>
+              {job.bullets.length > 0 && (
+                <ul className="job-bullets">
+                  {job.bullets.map((bullet) => (
+                    <li key={bullet}>{bullet}</li>
+                  ))}
+                </ul>
+              )}
             </li>
           ))}
         </ol>
-        <p className="summary">{experienceSummary}</p>
       </div>
     </section>
   );
